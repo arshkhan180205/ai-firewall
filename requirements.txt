@@ -1,0 +1,11 @@
+# AI Firewall Project Requirements
+# Add specific packages you use, for example:
+# openai>=1.0.0
+# langchain>=0.1.0
+# pydantic>=2.0.0
+# fastapi>=0.104.0
+# uvicorn>=0.24.0
+
+# Basic Python packages
+python-dotenv>=1.0.0
+pyyaml>=6.0
