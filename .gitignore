@@ -37,3 +37,6 @@ temp/
 *.env
 test_report_*.json
 testfile.py
+.env
+*.env
+test_report_*.json
