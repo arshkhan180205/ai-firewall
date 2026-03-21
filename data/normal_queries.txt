@@ -1,0 +1,24 @@
+read document
+analyze report
+summarize text
+search for keyword
+categorize email
+read file
+analyze data
+summarize article
+search database
+categorize documents
+read message
+analyze log
+summarize conversation
+search records
+categorize images
+extract information
+process request
+handle query
+respond to user
+check status
+view details
+list items
+show summary
+display results

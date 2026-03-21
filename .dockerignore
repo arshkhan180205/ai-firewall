@@ -1,0 +1,9 @@
+firewall-env/
+__pycache__/
+*.pyc
+.git
+.gitignore
+test_report_*.json
+data/
+tests/
+README.md

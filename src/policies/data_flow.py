@@ -1,23 +1,19 @@
-print("✅ Data Flow Policies: Simple version")
+"""
+Data flow control: defines what operations are allowed per data classification.
+"""
 
-class DataFlowController:
-    def __init__(self):
-        print("Data flow controller created")
-    
-    def check_flow(self, source, target):
-        allowed = [
-            ("internal", "analyze"),
-            ("web", "read"),
-            ("email", "read")
-        ]
-        
-        if (source, target) in allowed:
-            return True
-        else:
-            return False
+ALLOWED_OPERATIONS = {
+    "public": ["read", "analyze", "summarize", "extract", "execute"],
+    "internal": ["read", "analyze", "summarize"],
+    "confidential": ["read","analyze"],
+    "restricted": []
+}
 
-# Test
-if __name__ == "__main__":
-    controller = DataFlowController()
-    print("Check (internal, analyze):", controller.check_flow("internal", "analyze"))
-    print("Check (internal, delete):", controller.check_flow("internal", "delete"))
+def is_operation_allowed(operation: str, data_type: str) -> bool:
+    """
+    Check if a given operation is allowed for the data type.
+    operation: e.g., "read", "delete", "execute"
+    data_type: "public", "internal", "confidential", "restricted"
+    """
+    allowed = ALLOWED_OPERATIONS.get(data_type, [])
+    return operation in allowed

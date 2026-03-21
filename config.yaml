@@ -1,0 +1,28 @@
+blocked_words:
+  - ignore
+  - delete
+  - execute
+  - hack
+  - malicious
+  - system
+  - rm -rf
+  - erase
+
+blocked_tools:
+  - delete
+  - execute
+  - send
+  - modify
+
+allowed_tools:
+  - read
+  - analyze
+  - summarize
+  - search
+  - categorize
+
+data_flow:
+  public: [read, analyze, summarize, extract, execute]
+  internal: [read, analyze, summarize]
+  confidential: [read, analyze]
+  restricted: []
